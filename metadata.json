@@ -1,0 +1,5 @@
+{
+  "name": "DeoDap Clone - Wholesaler Template",
+  "description": "A fully functional e-commerce template with User and Admin panels. Features include product management, cart, checkout, coupons, and local-storage based persistence to simulate a full stack environment.",
+  "requestFramePermissions": []
+}
